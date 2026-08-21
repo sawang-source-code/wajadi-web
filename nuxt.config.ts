@@ -30,7 +30,7 @@ export default defineNuxtConfig({
         { name: 'robots', content: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' },
         { name: 'description', content: 'WaJadi adalah platform AI bot untuk jualan online — chat-based shopping, katalog produk, pembayaran & checkout otomatis. Ganti toko online ribet jadi chatbot pintar.' },
         { name: 'author', content: 'WaJadi' },
-        { name: 'theme-color', content: '#0B1F3A' },
+        { name: 'theme-color', content: '#f7f7f7' },
         // Open Graph
         { property: 'og:type', content: 'website' },
         { property: 'og:site_name', content: 'WaJadi' },
@@ -49,6 +49,9 @@ export default defineNuxtConfig({
         { rel: 'canonical', href: 'https://wajadi.com' },
         { rel: 'icon', type: 'image/png', href: '/icon.png' },
         { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
+        { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
+        { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
+        { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap' },
       ],
     },
   },
