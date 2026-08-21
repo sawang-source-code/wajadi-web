@@ -2,9 +2,9 @@
   <div class="landing overflow-x-clip">
     <!-- ============ HERO — center stack, 70px display ============ -->
     <section class="relative pt-24 pb-0 px-6">
-      <!-- Peach Whisper decorative gradient -->
-      <div class="absolute inset-x-0 top-0 h-[560px] pointer-events-none hero-glow"
-           style="background: linear-gradient(rgba(255,219,184,0.10) 0%, rgba(255,255,255,0.02) 100%);"></div>
+      <!-- Soft neutral glow (very subtle) -->
+      <div class="absolute inset-x-0 top-0 h-[480px] pointer-events-none hero-glow"
+           style="background: radial-gradient(60% 80% at 50% 0%, rgba(24,24,37,0.035) 0%, rgba(255,255,255,0) 70%);"></div>
 
       <div class="max-w-page mx-auto text-center relative">
         <div class="hero-reveal inline-flex items-center gap-2 px-4 py-1.5 rounded-badge bg-dialog-snow border border-dialog-ash/25 text-dialog-graphite text-[13px] font-medium">
